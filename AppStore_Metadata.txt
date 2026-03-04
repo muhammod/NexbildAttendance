@@ -1,0 +1,161 @@
+# ============================================
+# NEXBILD ATTENDANCE — APP STORE METADATA
+# Copy-paste these into App Store Connect
+# ============================================
+
+# ── APP INFORMATION ──────────────────────────
+
+App Name:           Nexbild Attendance
+Subtitle:           Construction Workforce Tracker
+Bundle ID:          com.nexbild.attendance
+SKU:                NEXBILD-ATTENDANCE-001
+Primary Language:   English (U.S.)
+Category:           Business
+Secondary Category: Productivity
+
+
+# ── VERSION INFORMATION ──────────────────────
+
+Version:            1.0.0
+Build:              1
+Copyright:          © 2026 Nexbild LLC
+Age Rating:         4+
+
+
+# ── APP STORE DESCRIPTION ────────────────────
+
+Nexbild Attendance is a construction workforce management app built for project managers. Track attendance, capture OSHA documentation, file incident reports, and generate exportable reports — all from your iPhone.
+
+ATTENDANCE TRACKING
+• Photo + signature check-in for every worker
+• Automatic hours calculation with overtime tracking
+• Configurable regular hours limit (4-12 hours)
+
+EMPLOYEE MANAGEMENT
+• Central employee hub with search, sort, and filter
+• Store up to 6 OSHA cards and ID photos per worker
+• Assign employees to multiple projects
+• Profile photos and trade classification
+
+PROJECT MANAGEMENT
+• Manage multiple construction projects
+• Assign project managers with contact details
+• Track project status (active, paused, completed)
+
+INCIDENT REPORTING
+• Categorized reports: Injury, Near Miss, Equipment Damage
+• Severity levels with evidence photo capture
+• Witness documentation
+
+RFI SYSTEM
+• Submit Requests for Information with categories and priority
+• Track open/closed status
+• Attach supporting photos
+
+DAILY WORK LOGS
+• Log work performed, weather, delays, and safety notes
+• Record materials, equipment, and site visitors
+• Attach unlimited site photos
+
+EXPORT & REPORTS
+• Export to PDF, CSV, or Word-compatible HTML
+• Daily, monthly, yearly, or custom date ranges
+• Combined or individual report types
+• Branded PDFs with company logo
+
+MULTI-LANGUAGE
+• English, Spanish, Chinese, Bengali, Arabic, Hindi
+
+WORKS OFFLINE
+• All data stored locally on your device
+• No internet required for daily operations
+
+Built for the field. No cloud account required.
+
+
+# ── KEYWORDS (100 characters max) ────────────
+
+construction,attendance,workforce,OSHA,project manager,time tracking,safety,incident,RFI,work log
+
+
+# ── PROMOTIONAL TEXT (170 chars) ─────────────
+
+Track construction crew attendance with photo check-in, OSHA card storage, incident reports, and PDF exports. Built for project managers. Works offline.
+
+
+# ── SUPPORT URL ──────────────────────────────
+
+https://nexbild.com/support
+
+
+# ── MARKETING URL ────────────────────────────
+
+https://nexbild.com
+
+
+# ── PRIVACY POLICY URL ───────────────────────
+# (REQUIRED - you must host this before submission)
+
+https://nexbild.com/privacy
+
+
+# ── WHAT'S NEW (Version 1.0.0) ───────────────
+
+Initial release of Nexbild Attendance:
+• Attendance tracking with photo and signature capture
+• Central employee hub with OSHA card storage
+• Incident reports and RFI system
+• Daily work logs with site photos
+• Multi-format export (PDF, CSV, Word)
+• Support for 6 languages
+
+
+# ── REVIEW NOTES FOR APPLE ───────────────────
+# (Paste this in the "Notes" field during submission)
+
+Demo Credentials:
+- Open the app for the first time
+- Complete the company setup (enter any company name, address, email, and create a password)
+- This creates a local account — no server or internet connection needed
+- All data is stored locally on-device using SwiftData
+
+The app does not require a backend server. It is a fully local-first application.
+
+Camera permission is used for:
+1. Employee attendance check-in photos
+2. OSHA card / ID photo capture
+3. Incident report evidence photos
+4. Daily work log site photos
+
+Location permission is used only for weather display on the dashboard (Open-Meteo API, no user tracking).
+
+No user data is collected, transmitted, or stored on any external server.
+
+
+# ── SCREENSHOTS NEEDED ──────────────────────
+# You need 3-10 screenshots for each device size:
+#
+# REQUIRED:
+#   iPhone 6.7" (iPhone 15 Pro Max) — 1290 x 2796 px
+#   iPhone 6.5" (iPhone 14 Plus)    — 1284 x 2778 px
+#
+# OPTIONAL (but recommended):
+#   iPad 12.9" (6th gen)            — 2048 x 2732 px
+#
+# RECOMMENDED SCREENSHOTS (in order):
+#   1. Dashboard with weather + stats
+#   2. Take Attendance flow (photo capture)
+#   3. Central Employee Hub (search/filter)
+#   4. Employee Detail with OSHA cards
+#   5. Export Center (format picker)
+#   6. Daily Work Log form
+#   7. Incident Report form
+#   8. History Calendar view
+#   9. Settings with Language selector
+#  10. Login screen
+
+
+# ── APP ICON ─────────────────────────────────
+# Required: 1024 x 1024 px PNG (no alpha/transparency)
+# This goes in Assets.xcassets > AppIcon
+# File name: AppIcon.png
